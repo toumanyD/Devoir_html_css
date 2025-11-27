@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: #eef4fb;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar .logo {
+  width: 140px;
+  margin-bottom: 40px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar li a {
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+}
+
+.sidebar li.active a {
+  font-weight: bold;
+  color: #0b69b7;
+}
+
+.logout {
+  margin-top: 40px;
+}
+
+.logout a {
+  text-decoration: none;
+  color: #c00;
+  font-weight: bold;
+}
+
+/* CONTENU PRINCIPAL */
+.content {
+  flex: 1;
+  padding: 25px 40px;
+  overflow-y: auto;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  font-size: 30px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: bold;
+}
+
+/* BARRE DE RECHERCHE */
+.search {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.search input,
+.search select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn-search {
+  background: #4b4dc7;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-add {
+  background: #f4b000;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* GRID DES ARTICLES */
+.articles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card .ref {
+  color: #0b69b7;
+  font-size: 14px;
+}
+
+.card h3 {
+  margin-top: 5px;
+  font-size: 17px;
+}
+
+.card .info {
+  font-size: 14px;
+  color: #444;
+}
